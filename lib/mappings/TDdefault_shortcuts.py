@@ -104,16 +104,16 @@ network.list.up	k
 network.list.right	.			
 network.list.left	,			
 				
-network.add.operator.menu	tab			
 network.add.operator	tab			
+network.add.operator.menu	tab			
 network.add.operator.null	alt.n			
-network.edit.prefs	alt.p			
+network.edit.prefs	ctrl.'			
 network.license.manager	alt.k			
 network.winplacement	alt.w			
 network.new.project	ctrl.p			
 network.explorer	alt.f			
 network.console	alt.c			
-network.export.movie	ctrl.m			
+network.export.movie	ctrl.shift.m			
 network.midimapper	alt.d			
 network.beat	000			
 network.open.viewer	shift.v			
@@ -139,7 +139,7 @@ network.annotate	shift.a
 network.networkbox	shift.b			
 network.comment	shift.c			
 				
-dat.home	ctrl.h			
+dat.home	000			
 dat.home.preferred	ctrl.g			
 				
 group.add.group	G			
@@ -161,7 +161,7 @@ app.textport	alt.t
 app.variables	alt.v			
 app.performance	alt.y			
 app.undo	ctrl.z			
-app.redo	ctrl.y			
+app.redo	ctrl.shift.z			
 				
 				
 chopviewer.home	h			
@@ -205,3 +205,4 @@ keyframer.add.all.playhead	ctrl.k
 keyframer.zoom.plus	ctrl.=			
 keyframer.zoom.minus	ctrl.-			
 				
+save.nosavequit	ctrl.del			

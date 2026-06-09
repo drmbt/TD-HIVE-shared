@@ -1,11 +1,6 @@
 ﻿"""
-Extension classes enhance TouchDesigner components with python. An
-extension is accessed via ext.ExtensionClassName from any operator
-within the extended component. If the extension is promoted via its
-Promote Extension parameter, all its attributes with capitalized names
-can be accessed externally, e.g. op('yourComp').PromotedFunction().
- 
-Help: search "Extensions" in wiki
+PresetStinger is a component that allows you to create and manage presets for your TouchDesigner projects.
+It injects a PresetSting into the target operator and manages the presets for all operators in the project that have a PresetSting extension.
 """
 
 from TDStoreTools import StorageManager
@@ -372,6 +367,9 @@ class PresetStinger:
 
 #	local preset methods
 	def Addpreset(self):
+		"""
+		Main way to add a new preset to a component through the UI
+		"""
 		op(self.ownerComp.par.Selectedpath).Addpreset()
 
 	def Jump(self):

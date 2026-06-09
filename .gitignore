@@ -15,6 +15,9 @@
 
 *.dmp
 
+*.claude/**
+*.modus/**
+.modus
 
 #exclude everything
 local/*
